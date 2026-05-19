@@ -62,7 +62,13 @@ docker run --rm -it \
   --domains ${APPS_API_DOMAIN} \
 ```
 
-6. Then, you get in `ssl` folder your certificates. You can just copy it in your project, setup nginx and use:
+6. Remove docker compose
+
+```bash
+docker compose down -v
+```
+
+7. Then, you get in `ssl` folder your certificates. You can just copy it in your project, setup nginx and use:
 
 ```bash
 # Copy your ssl folder to project
